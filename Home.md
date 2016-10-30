@@ -1,1 +1,1 @@
-Welcome to the city-dashboard wiki!
+- [Примеры других городов](https://github.com/opendataby/city-dashboard/wiki/%D0%9F%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D1%8B-%D0%B4%D1%80%D1%83%D0%B3%D0%B8%D1%85-%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%BE%D0%B2)
